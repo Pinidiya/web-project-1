@@ -1,0 +1,291 @@
+
+/* navigation bar css begin */
+
+nav {
+    background-color: rgba(145, 142, 136, 0.2); /* Initial background with opacity */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    margin: 20px auto;
+    width: fit-content;
+    box-shadow: 0 4px 6px rgba(209, 188, 104, 0.448);
+    transition: all 0.3s ease-in-out; /* Smooth transition for all properties */
+}
+
+nav:hover {
+    background-color: rgba(235, 180, 71, 0.7); /* Change background on hover */
+    transform: translateY(-5px); /* Move nav up a little on hover */
+    box-shadow: 0 8px 12px rgba(174, 160, 3, 0.6); /* Increase shadow for effect */
+}
+
+nav:active {
+    animation: pulse 0.5s ease-out; /* Pulse effect on click */
+}
+nav ul {
+    font-family: "Poppins", serif;
+    font-weight: 100;
+    font-style: normal;
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: rgb(45, 46, 46);
+    text-decoration: none;
+    padding: 10px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: #067b52;
+    transform: scale(1.1);
+}
+
+/* navigation bar css end */
+
+.pagetopic {
+    color: #000000;
+    padding-top: 10px;
+    padding-left: 10%;
+    padding-right: 10%;
+    font-size: 24px;
+}
+.cvdfi{
+    color:#000000;
+    font-family:Arial, Helvetica, sans-serif ;
+    font-size:25px;
+    text-align: justify;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.cvimg {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    border-radius: 10px;
+}
+.pagebody{
+}
+/*------Right side----------*/
+
+
+.exampleimgs {
+    float: right; /* Aligns the div to the left */
+    width:100%;
+    background-color: rgb(255, 255, 255);
+}
+.designcv p{
+    font-size: 17px;
+    text-align: justify;
+    padding-left: 2.5%;
+    padding-right:2.5%;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+
+.headtext h3{
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    background-color: rgb(255, 255, 255);
+    display: flex; /* Use flexbox to place items side by side */
+    gap: 0px;
+    padding-left: 2.5%;
+    padding-right:2.5%;
+
+}
+.weblist ul{
+    font-size: 20px;
+    padding-left: 43%;
+    list-style-type:square;
+
+}
+.exaplecv h3{
+    font-size: 20px;
+    padding-left:5px ;
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+}
+.cvimgone img{
+    width: 100%;
+    height: auto;
+    padding-top: 5px;
+    
+
+}
+.cvimgone {
+    display: flex; /* Use flexbox to place items side by side */
+    align-items: center;
+}
+.cvonedis {
+    font-size: 50px;
+    background-color: #ffffffff;
+    width: 50%;
+    height: auto;
+    font-family: cursive;
+  
+}
+.cvone {
+    width: 75%;
+}
+.cvimgtwo img{
+    width: 100%;
+    height: auto;
+ 
+}
+.cvimgtwo {
+    display: flex; /* Use flexbox to place items side by side */
+    align-items: center;
+}
+.cvtwodis {
+    font-size: 50px;
+    background-color: #ffffff;
+    width: 50%;
+    height: auto;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left;
+    padding-left: 10px;
+}
+.cvtwo {
+    width: 75%;
+}
+.cvimgthree img {
+    width: 100%;
+    height: auto;
+}
+.cvimgthree{
+    display: flex; /* Use flexbox to place items side by side */
+    align-items: center;
+}
+.cvthreedis {
+    font-size: 50px;
+    background-color: #fffefe;
+    width: 50%;
+    height: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.cvthree {
+    width: 75%;
+}
+
+
+/*---------left side--------*/
+
+.aboutcv {
+    width: 100%; /* Set the width to half of the page */
+    background-color: rgb(255, 255, 255);
+
+}
+.aboutcv p{
+    font-family:Arial, Helvetica, sans-serif ;
+
+}
+
+.aboutcv h3 {
+
+    margin-bottom: 10px; 
+    font-weight: bold;
+    padding-left: 10%;
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-right: 5%;
+}
+.aboutcv h4{
+    padding-left: 10%;
+    font-weight: bold;
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-right: 5%;
+} 
+.pharaone p {
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+
+}
+.tips p {
+    padding-left: 10%; /* Adds 5% padding from the left */
+    font-size: 17px; /* Sets the font size to 15px */
+    padding-right: 5%;
+
+    }
+.tiplist ul{
+    padding-left: 20%;
+    margin-top: 10px;
+    font-size: 17px;
+    list-style-type:square;
+    padding-right: 5%;
+    font-family:Arial, Helvetica, sans-serif ;
+
+}
+.updcv p{
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}
+.updli ul{
+    padding-left: 20%;
+    margin-top: 10px;
+    font-size: 17px;
+    list-style-type: square;
+    padding-right: 5%;
+    font-family:Arial, Helvetica, sans-serif ;
+
+}
+.selectcv p{
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}
+.contact p{
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}
+.introduction p{
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}
+.education p{
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}
+.education ul{
+    padding-left: 30%;
+    list-style-type: square;
+    padding-right: 5%;
+    font-family:Arial, Helvetica, sans-serif ;
+    margin-top: 10px;
+
+
+}
+.workhistory p {
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}
+.workhistory ul{
+    padding-left: 30%;
+    list-style-type: square;
+    padding-right: 5%;
+    font-family:Arial, Helvetica, sans-serif ;
+    margin-top: 5px;
+}
+.references p{
+    padding-left: 10%;
+    font-size: 17px;
+    padding-right: 5%;
+}

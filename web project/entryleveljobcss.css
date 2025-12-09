@@ -1,0 +1,13 @@
+.pagehead{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.pagehead h2 {
+    font-size: 24px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(145, 143, 143) ;
+    background-color:blueviolet;
+}
+.pagehead p{
+    text-align: justify;
+}
